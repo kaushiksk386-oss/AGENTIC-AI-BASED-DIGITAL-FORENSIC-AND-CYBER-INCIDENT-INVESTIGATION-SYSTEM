@@ -1,0 +1,2 @@
+# AGENTIC-AI-BASED-DIGITAL-FORENSIC-AND-CYBER-INCIDENT-INVESTIGATION-SYSTEM
+Tracepoint is an AI-assisted DFIR platform integrating evidence hashing, log analysis, timestamp normalisation, MITRE ATT&amp;CK detection, attack-chain correlation, timeline visualisation, and reporting. It combines deterministic forensic methods with AI assistance separating confirmed findings from AI-generated hypotheses for investigators.
